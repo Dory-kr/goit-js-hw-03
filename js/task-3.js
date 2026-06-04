@@ -1,8 +1,8 @@
 function filterArray(numbers, value) {
     const result = [];
     for (let i = 0; i < numbers.length; i += 1){
-        if (number[i] > value) {
-            result.push(number[i]);
+        if (numbers[i] > value) {
+            result.push(numbers[i]);
         }
     }
     return result;
